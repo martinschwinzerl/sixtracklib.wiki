@@ -1,4 +1,4 @@
-This is my proposal:
+Proposal:
 
 |Name | Description |
 | ------------- |-------------|
