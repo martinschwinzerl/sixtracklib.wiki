@@ -1,4 +1,6 @@
-Proposal:
+# Proposal
+
+## Data
 
 |Name | Description |
 | ------------- |-------------|
@@ -10,8 +12,18 @@ Proposal:
 | Particles | Object holding coordinates of an ensemble of particles structured (in array of) structures of arrays|
 |  | Object holding coordinates of an ensemble of particles structured in structure of arrays|
 
+
+
 Notes:
 * Data in objects can be accessed through fields of a 64 bit aligned C structure. Fields can be scalar, inlined array or structures or pointer to arrays or structures. Size are frozen after creation at run time.  Slots data can be changed after an object is created.
 * Element in a buffer can be accessed by an index.
   
+## Hardware
+|Name | Description |
+| ------------- |-------------|
+| Node | Machine that has a coherent memory and multiple devides  |
+| Device | Can be a CPU or GPU. Each device can parallelize at a "thread" level and "simd" level|
+| "Thread" | Asynchronous parallelization (C: thread, OpenMP: thread, OpenCL: work group, Cuda: Block) |
+| "Simd" | Synchronous parallelization (C: vector operation; OpenMP: simd, OpenCL: local thread, Cuda: thread) |
+
 
