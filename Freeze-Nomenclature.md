@@ -14,7 +14,7 @@
 
 ## Hardware
 | CPU | Cuda |  OpenCL |
-| ------------- |-------------|
+| ------------- |------|-------|
 |SIMD  | Thread | Work-item |
 | Thread | Block |  Work-group |
 | Process | Stream | Queue|
