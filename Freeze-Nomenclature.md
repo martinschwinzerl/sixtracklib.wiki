@@ -3,7 +3,7 @@ Proposal:
 |Name | Description |
 | ------------- |-------------|
 | Element | Object holding parameters for beam element tracking functions|
-| Particles | Object holding coordinates of an ensemble of particles structured in SOA|
+| Particles | Object holding coordinates of an ensemble of particles structured in structure of arrays|
 | Block (or Line or ElementList) | List of Element references |
 | Buffer (or Block) | Object holding a set of objects, particles and/or beam element data |
 | Object | Container of related data stored in 64bit contiguous slots|
