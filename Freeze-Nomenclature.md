@@ -12,6 +12,14 @@
 | Particles | Object holding coordinates of an ensemble of particles structured (in array of) structures of arrays|
 |  | Object holding coordinates of an ensemble of particles structured in structure of arrays|
 
+## Hardware
+| CPU | Cuda |  OpenCL |
+| ------------- |-------------|
+|SIMD  | Thread | Work-item |
+| Thread | Block |  Work-group |
+| Process | Stream | Queue|
+| Core  | Device  | Context |
+| Machine | | |
 
 
 Notes:
