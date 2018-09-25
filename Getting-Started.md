@@ -37,6 +37,18 @@ SixTrackLib uses `Particles` objects that contains a set of particle coordinates
 |Delete buffer| `st_Buffer_delete(buf)`   |
 |---------| ----------|
 
+### Generic Object API
+
+| Function|  Definition |
+|---------| ----------  |
+|Create new uninitialized object| `st_<name>* be = st_<name>_new(buf)`   |
+|Create and initialize object| `st_<name>* be = st_<name>_add(buf, ...  )`   |
+|Duplicate and object| ???`st_<name>* be = st_<name>( buf, ... )`   |
+|---------| ----------|
+
+
+
+
 ### Particles
 
 Definition `sixtracklib/sixtracklib/common/particles.h`
