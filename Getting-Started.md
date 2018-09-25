@@ -61,14 +61,15 @@ Definition `sixtracklib/sixtracklib/common/particles.h`
 | at_element_id| Int(num_particles)  | |
 | at_turn      | Int(num_particles)  | |
 | state        | Int(num_particles)  | |
-|------------- | ------------------- |-----|
+
 
 | Function|  Definition |
 |---------| ----------  |
 |Add Particles to buffer| `st_Particles* particles = st_Particles_new( buf, NUM_PARTICLES );`   |
-|Set one coordinate | `st_Particles_set_rpp( particles, ( double[] ){ 1.0, 1.0, 1.0, 1.0 } );`   |
-|Store buffer to file| ???`st_Buffer* buf = st_Buffer_to_file( "path/to/file" )`   |
-|Delete buffer| `st_Buffer_delete(buf)`   |
+|Set one coordinate array| `st_Particles_set_<field>( particles, ( double[] ) array );`   |
+|Set one coordinate value| `st_Particles_set_<field>_value( particles, index, value );`   |
+|Get one coordinate array| `double[] st_Particles_get_<field>( particles );`   |
+|Get one coordinate value| `st_Particles_get_<field>_value( particles, index );`   |
 |---------| ----------|
 
 
