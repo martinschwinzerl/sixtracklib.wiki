@@ -14,6 +14,9 @@
 
 * CUDA needs to be optimized
 * OpenMP needs to be implemented
+* auto vectorization
+* multi precision (c++)
+* explicit vectorization (c++)
 * Beam-beam kernels to be split
 
 ## Features
