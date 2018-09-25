@@ -70,7 +70,79 @@ Definition `sixtracklib/sixtracklib/common/particles.h`
 |Set one coordinate value| `st_Particles_set_<field>_value( particles, index, value );`   |
 |Get one coordinate array| `double* array = st_Particles_get_<field>( particles );`   |
 |Get one coordinate value| `double value =st_Particles_get_<field>_value( particles, index );`   |
-|---------| ----------|
+
+## Buffer structure
+
+A buffer contains as set of objects that can be addressed using a pointer to a 8-byte aligned C structure. Fields of the structure can be scalar, array or pointer to array to structures. Each objects and their fields are stored contiguously in memory. A buffer has the following structure.
+
+| Section |  Description |
+| ------- |  -------- |
+| Header  | Buffer sizes |
+| Slots   | Fields of all objects 8-byte aligned |
+| Objects | Object references |
+| Pointers | List of pointer addresses |
+| Garbage | List of unused space in slots|
+
+### Header
+| Field |  Description |
+| ------- |  -------- |
+| Base  | Pointer to self |
+| Size   | Buffer size in bytes |
+| size_header | Size of the header section |
+| size_slots | Size of the slots section  |
+| size_objects | Size of the object section|
+| size_pointers | Size of pointer section|
+| size_garbage | Size of garbage section|
+| p_slots | Pointer to the slots section  |
+| p_objects | Pointer to the objects section|
+| p_pointers | Pointer to pointers section|
+| p_garbage | Pointer to garbage section|
+
+### Slots
+| Field |  Description |
+| ------- |  -------- |
+| size_slots | Size of the slots section  |
+| n_slots | Number of used slots |
+| slot 1 | First slot |
+| ... | .... |
+| slot n_slots | Last slot |
+
+### Objects
+| Field |  Description |
+| ------- |  -------- |
+| size_objects | Size of the objects section  |
+| n_objects | Number of objects |
+| ptr 1 | Point to the first slot of the first object |
+| type 1 | Type of the first object |
+| size 1 | Size of the first object |
+|  ... | ... |
+| ptr n_objects | Point to the last slot of the first object |
+| type n_objects | Type of the last object |
+| size n_objects | Size of the last object |
+
+### Pointer
+| Field |  Description |
+| ------- |  -------- |
+| size_pointers | Size of the pointers section  |
+| n_pointers | Number of pointers |
+| ptr 1 | Pointer to the first pointer in slots |
+|  ... | ... |
+| ptr n_pointer | Pointer to the last pointers in slots |
+
+### Garbage
+| Field |  Description |
+| ------- |  -------- |
+| size_garbage | Size of the garbage section  |
+| n_garbage | Number of garbage section in slots |
+| ptr 1 | Pointer to the first unused slot |
+| size 1 | Size in byte of the first section of unused slots |
+...
+| ptr n_garbage | Pointer to the last unused slot |
+| size n_garbage | Size in byte of the last section of unused slots |
+
+
+
+
 
 
 
