@@ -28,9 +28,52 @@ SixTrackLib uses `Particles` objects that contains a set of particle coordinates
 
 | Function|  Definition |
 |---------| ----------  |
-|Create buffer| `st_Buffer* buf = st_Buffer_new( INITIAL_CAPACITY )`   |
-|Delete buffer| ``   |
+|Create empty buffer| `st_Buffer* buf = st_Buffer_new( INITIAL_CAPACITY )`   |
+|Create buffer from file| `st_Buffer* buf = st_Buffer_new_from_file( "path/to/file" )`   |
+|Store buffer to file| ???`st_Buffer* buf = st_Buffer_to_file( "path/to/file" )`   |
+|Delete buffer| `st_Buffer_delete(buf)`   |
 |---------| ----------|
+
+### Particles
+
+Definition `sixtracklib/sixtracklib/common/particles.h`
+
+|Slot | Type | Definition| 
+|----------| ------------|---------|
+|num_particles | Int | |
+|q0        |  Real(num_particles) | |
+|mass0     |  Real(num_particles) | eV |
+|beta0     |  Real(num_particles) | nounit |
+| gamma0       | Real(num_particles) |  nounit |
+| p0c          | Real(num_particles) |  eV |
+| s            | Real(num_particles) |  [m] |
+| x            | Real(num_particles) |  [m] |
+| y            | Real(num_particles) |  [m] |
+| px           | Real(num_particles) |  Px/P0 |
+| py           | Real(num_particles) |  Py/P0 |
+| zeta         | Real(num_particles) |  [m]
+| psigma       | Real(num_particles) |  (E-E0) / (beta0 P0c) conjugate of sigma |
+| delta        | Real(num_particles) |  P/P0-1 = 1/rpp-1 |
+| rpp          | Real(num_particles) |  ratio P0 /P |
+| rvv          | Real(num_particles) |  ratio beta / beta0 |
+| chi          | Real(num_particles) |  q/q0 * m/m0  |
+| particle_id  | Int(num_particles)  | |
+| at_element_id| Int(num_particles)  | |
+| at_turn      | Int(num_particles)  | |
+| state        | Int(num_particles)  | |
+|------------- | ------------------- |-----|
+
+| Function|  Definition |
+|---------| ----------  |
+|Add Particles to buffer| `st_Particles* particles = st_Particles_new( buf, NUM_PARTICLES );`   |
+|Set one coordinate | `st_Particles_set_rpp( particles, ( double[] ){ 1.0, 1.0, 1.0, 1.0 } );`   |
+|Store buffer to file| ???`st_Buffer* buf = st_Buffer_to_file( "path/to/file" )`   |
+|Delete buffer| `st_Buffer_delete(buf)`   |
+|---------| ----------|
+
+
+
+
 
 
 
