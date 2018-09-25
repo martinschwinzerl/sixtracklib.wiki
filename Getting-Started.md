@@ -101,11 +101,6 @@ A buffer contains as set of objects that can be addressed using a pointer to a 8
 | ------- |  -------- |
 | Base  | Pointer to self |
 | Size   | Buffer size in bytes |
-| size_header | Size of the header section |
-| size_slots | Size of the slots section  |
-| size_objects | Size of the object section|
-| size_pointers | Size of pointer section|
-| size_garbage | Size of garbage section|
 | p_slots | Pointer to the slots section  |
 | p_objects | Pointer to the objects section|
 | p_pointers | Pointer to pointers section|
