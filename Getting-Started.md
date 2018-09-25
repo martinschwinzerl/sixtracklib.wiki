@@ -86,7 +86,7 @@ To build the examples:
 
 ## Buffer structure
 
-A buffer contains as set of objects that can be addressed using a pointer to a 8-byte aligned C structure. Fields of the structure can be scalar, array or pointer to array to structures. Each objects and their fields are stored contiguously in memory. A buffer has the following structure.
+A buffer contains as set of objects that can be addressed using a pointer to a **8-byte aligned C structure**. Fields of the structure can be scalar, array or pointer to array to structures. Each objects and their fields are stored contiguously in memory. A buffer has the following structure.
 
 | Section |  Description |
 | ------- |  -------- |
