@@ -7,7 +7,9 @@
 git clone https://github.com/martinschwinzerl/sixtracklib
 cd sixtracklib
 ```
-### Edit `Settings.cmake` and in case install googletest for unit tests
+
+Edit `Settings.cmake` and in case install (temporarily) googletest for unit tests 
+
 
 ### Build
 ```
