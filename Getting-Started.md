@@ -71,6 +71,16 @@ Definition `sixtracklib/sixtracklib/common/particles.h`
 |Get one coordinate array| `double* array = st_Particles_get_<field>( particles );`   |
 |Get one coordinate value| `double value =st_Particles_get_<field>_value( particles, index );`   |
 
+## Simple examples
+
+Simple example can be found in `examples`.
+
+To build the examples:
+
+.....
+
+
+
 ## Buffer structure
 
 A buffer contains as set of objects that can be addressed using a pointer to a 8-byte aligned C structure. Fields of the structure can be scalar, array or pointer to array to structures. Each objects and their fields are stored contiguously in memory. A buffer has the following structure.
