@@ -125,8 +125,8 @@ A buffer contains as set of objects that can be addressed using a pointer to a *
 | size 1 | Size of the first object |
 |  ... | ... |
 | ptr n_objects | Point to the last slot of the first object |
-| type n_objects | Type of the last object |
-| size n_objects | Size of the last object |
+| type n_objects | Type of the last object  (integer) |
+| size n_objects | Size of the last object in bytes |
 
 ### Pointer
 | Field |  Description |
