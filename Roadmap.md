@@ -8,8 +8,16 @@
 
 ## Public API
 
-* [wip] Context object for OpenCL, Cuda, OpenMP
+* [wip] Context object for OpenCL
+* [Martin 4] Cuda, OpenMP, OpenMPI
 * [Riccardo 2] Python API
+
+## Features
+
+* [Riccardo&Martin 2] I/O function
+* [Riccardo 1] RF-multipole
+* [Riccardo & Martin 3] Executable for single particle studies without beam-beam
+* [later] Feature parity with SixTrack in terms of tracking functions
 
 ## Platforms and optimization
 
@@ -19,10 +27,3 @@
 * multi precision (c++)
 * explicit vectorization (c++)
 * Beam-beam kernels to be split
-
-## Features
-
-* [Riccardo&Martin 2] I/O function
-* [Riccardo 1] RF-multipole
-* [Riccardo & Martin 3] Executable for single particle studies without beam-beam
-* Feature parity with SixTrack in terms of tracking functions
